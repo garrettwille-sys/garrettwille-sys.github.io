@@ -8,22 +8,137 @@
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
-  .resume-page { max-width: 900px; }
-  .resume-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 18px; }
-  .resume-actions .btn { display: inline-block; min-width: 180px; margin: 0; }
-  .resume-frame { width: 100%; height: 1100px; border: 1px solid #fff; border-radius: 10px; background: #fff; }
-  @media (max-width: 600px) { .resume-frame { height: 600px; } }
+  .resume-page { max-width: 860px; }
+  .resume {
+    background: rgba(255, 255, 255, 0.96);
+    color: #222;
+    border-radius: 14px;
+    padding: 32px 36px;
+    text-align: left;
+  }
+  .resume h1 { color: #222; text-align: center; margin: 0 0 6px; font-size: 32px; }
+  .contact { text-align: center; font-size: 15px; margin: 0 0 8px; line-height: 1.6; }
+  .contact a { color: #7a2f9b; }
+  .resume h2 {
+    font-size: 18px; text-transform: uppercase; letter-spacing: 0.04em;
+    color: #7a2f9b; border-bottom: 2px solid #7a2f9b;
+    padding-bottom: 4px; margin: 26px 0 12px;
+  }
+  .entry { margin-bottom: 16px; }
+  .entry-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .entry-head strong { font-size: 16px; }
+  .date { font-size: 14px; color: #555; white-space: nowrap; }
+  .role { font-style: italic; font-size: 15px; margin: 2px 0 4px; }
+  .resume ul { margin: 4px 0 0; padding-left: 20px; }
+  .resume li { font-size: 15px; line-height: 1.5; margin-bottom: 3px; }
+  .resume p { font-size: 15px; line-height: 1.5; margin: 4px 0; }
+  .download { display: inline-block; min-width: 200px; margin: 0 0 18px; }
+  @media (max-width: 600px) { .resume { padding: 22px 18px; } .resume h1 { font-size: 26px; } }
 </style>
 </head>
 <body>
 <main class="card page resume-page">
   <a class="back" href="index.html">&larr; Back to home</a>
-  <h1>Resume</h1>
-  <div class="resume-actions">
-    <a class="btn" href="Garrett_Wille_Resume.pdf" target="_blank" rel="noopener">Open full screen</a>
-    <a class="btn" href="Garrett_Wille_Resume.pdf" download>Download PDF</a>
-  </div>
-  <iframe class="resume-frame" src="Garrett_Wille_Resume.pdf" title="Garrett Wille resume"></iframe>
+  <div style="text-align:center"><a class="btn download" href="Garrett_Wille_Resume.pdf" download>Download PDF</a></div>
+
+  <article class="resume">
+    <h1>Garrett Wille</h1>
+    <p class="contact">
+      Email: <a href="mailto:garrettwille@gmail.com">garrettwille@gmail.com</a> |
+      Phone: (609) 731-1773 | New York, New York |
+      LinkedIn: <a href="https://www.linkedin.com/in/garrettwille" target="_blank" rel="noopener">linkedin.com/in/garrettwille</a>
+    </p>
+
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="entry-head"><strong>Virginia Polytechnic Institute and State University (Virginia Tech)</strong><span class="date">Expected Graduation: May 2028</span></div>
+      <p>B.S. Business; Information Technology with Operations Supply Chain Management</p>
+    </div>
+
+    <h2>Work Experience</h2>
+    <div class="entry">
+      <div class="entry-head"><strong>The Coca-Cola Company</strong><span class="date">May 2026 – August 2026</span></div>
+      <p class="role">Sales and Strategic Account Management Summer Internship</p>
+      <ul>
+        <li>Managed a portfolio of 25+ franchise accounts across Northeast territories, overseeing retail operations by communicating with managers in person for major partners such as CVS.</li>
+        <li>Led inventory, ordering, and distribution processes, by using a pos system, excel and data analysis ensuring operational efficiency and product availability at each partner store.</li>
+        <li>Developed trusted partnerships with leadership stakeholders utilizing communication skills to support business objectives and enhance customer service.</li>
+        <li>Executed operational support for 25-35 client accounts daily, driving service excellence and resolving complex business needs.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><strong>AI Automation Services</strong><span class="date">May 2026 – Present</span></div>
+      <p class="role">Technology Operations Consultant (Freelance)</p>
+      <ul>
+        <li>Leveraged AI technologies to automate business processes and optimize operational workflows utilizing Claude Code and GoHighLevel, reducing manual effort and enhancing service delivery for a healthcare practice.</li>
+        <li>Built and deployed AI-powered communication and scheduling solutions, including a voice agent, chatbot, and patient portal, improving client experience and operational effectiveness.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><strong>Virginia Tech Student Engagement and Campus Life</strong><span class="date">August 2026 – Present</span></div>
+      <p class="role">Chillfield Student Engagement Engineer</p>
+      <ul>
+        <li>Selected from Virginia Tech's student population as 1 of 8 student leaders to plan and execute campus-wide engagement initiatives serving 10,000+ students annually.</li>
+        <li>Coordinated end-to-end event operations, including logistics, scheduling, stakeholder communications, and on-site execution for high-visibility programs.</li>
+        <li>Partnered with university leadership and external vendors to manage resources and ensure successful program delivery.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><strong>Campus Haul LLC</strong><span class="date">December 2025 – September 2026</span></div>
+      <p class="role">Executive Sales &amp; Brand Ambassador Internship</p>
+      <ul>
+        <li>Developed and executed marketing and outreach strategies across multiple channels, creating promotional materials that increased community engagement, visibility, and social media follower growth by more than 100%.</li>
+        <li>Built and maintained partnerships with local businesses, coordinating collaborative initiatives and supporting operational execution of marketing campaigns.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><strong>The Bedens Brook Club</strong><span class="date">July 2022 – August 2025</span></div>
+      <p class="role">Manager, Outside Services</p>
+      <ul>
+        <li>Managed daily operations and customer transactions through the point-of-sale (POS) system, overseeing tee time reservations, member purchases, and payment processing while ensuring operational accuracy and efficiency.</li>
+        <li>Delivered exceptional customer service while coordinating facility and equipment operations, supporting a high-quality member experience and smooth day-to-day business operations.</li>
+      </ul>
+    </div>
+
+    <h2>Activities</h2>
+    <div class="entry">
+      <div class="entry-head"><strong>Alpha Sigma Phi Fraternity</strong><span class="date">August 2024 – Present</span></div>
+      <p class="role">Website Manager</p>
+      <ul>
+        <li>Managed the fraternity's digital presence and communications, ensuring accurate, up-to-date content across online platforms using python.</li>
+        <li>Organized philanthropy initiatives and coordinated partnerships with members and community organizations to drive engagement.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><strong>Finance Club, Virginia Tech</strong><span class="date">September 2024 – Present</span></div>
+      <p class="role">Member</p>
+      <ul>
+        <li>Attended events featuring professionals from fintech and financial firms to gain industry insight and build network connections.</li>
+        <li>Engaged with peers and guest speakers to deepen understanding of career paths in finance and investment.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><strong>Learn to Be Tutoring</strong><span class="date">January 2023 – Present</span></div>
+      <p class="role">Volunteer</p>
+      <ul>
+        <li>Provided individualized academic support to underserved students, contributing to measurable improvements in student performance, including GPA increases of 0.5+ points.</li>
+        <li>Developed tailored learning plans and built strong relationships to support student success and long-term academic growth.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><strong>Special Olympics Virginia Area 9</strong><span class="date">August 2026 – Present</span></div>
+      <p class="role">Volunteer</p>
+      <ul>
+        <li>Volunteer weekly on Tuesday nights, coaching athletes in volleyball and basketball and supporting regular training sessions.</li>
+        <li>Coach and support 15+ athletes in developing athletic skills, teamwork, and sportsmanship while fostering an inclusive environment.</li>
+      </ul>
+    </div>
+
+    <h2>Skills and Interests</h2>
+    <p><strong>Technical:</strong> Python, Java, Microsoft Suite (Excel, Word, PowerPoint), Communication, Social Media Management and Data Analysis</p>
+    <p><strong>AI:</strong> Claude Code Certified (Claude Code in Action Anthropic course), GoHighLevel AI (AI Chatbot and Voice Agent Development)</p>
+    <p><strong>Interests:</strong> Financial Markets, AI &amp; business automation, golf (8 handicap), marathon running, travel (visited all 50 U.S. states)</p>
+  </article>
 </main>
 <footer>&copy; Garrett Wille, 2026. Based on a design by w3schools.</footer>
 </body>
