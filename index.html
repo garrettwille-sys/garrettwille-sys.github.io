@@ -14,7 +14,7 @@
   <p class="intro">I'm <span class="name">Garrett Wille</span>. I'm a student at Virginia Tech.</p>
 
   <h2>My work</h2>
-  <details class="post-preview">
+  <details class="post-preview" name="work">
     <summary class="btn">Blog post</summary>
     <div class="preview">
       <h3>An Insight of Youth on the Growth of Golf</h3>
@@ -22,7 +22,7 @@
       <a class="read" href="https://medium.com/@garrettwille/an-insight-of-youth-on-the-growth-of-golf-by-garrett-wille-373371d321c9" target="_blank" rel="noopener">Read</a>
     </div>
   </details>
-  <details class="post-preview">
+  <details class="post-preview" name="work">
     <summary class="btn">Video</summary>
     <div class="preview">
       <h3>Fix Your Driver Swing in 60 Seconds</h3>
@@ -30,7 +30,7 @@
       <a class="read" href="https://drive.google.com/file/d/10CtNMHIf4mFIDdyRPkHCgQfWu-rIwS4u/view?usp=sharing" target="_blank" rel="noopener">Watch</a>
     </div>
   </details>
-  <details class="post-preview">
+  <details class="post-preview" name="work">
     <summary class="btn">Podcast</summary>
     <div class="preview">
       <h3>What Have You Been Buying?</h3>
@@ -44,5 +44,16 @@
   <a class="btn" href="https://www.linkedin.com/in/garrettwille/" target="_blank" rel="noopener">LinkedIn</a>
 </main>
 <footer>&copy; Garrett Wille, 2026. Based on a design by w3schools.</footer>
+<script>
+  // Only one preview open at a time (backup for browsers without <details name>)
+  document.querySelectorAll('details.post-preview').forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (!d.open) return;
+      document.querySelectorAll('details.post-preview').forEach(function (other) {
+        if (other !== d) other.open = false;
+      });
+    });
+  });
+</script>
 </body>
 </html>
